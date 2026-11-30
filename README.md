@@ -56,6 +56,10 @@ I am an emotional brick wall!! it can and WILL take me a long time to process em
 not exactly the smartest either so a lot of intellectual talk will just fly over my head..
 
 # $\color{#fc8403}{\text{PONIES THAT I'M REALLY PROUD OF}}$ ^^
+<img width="204" height="204" alt="pony-town-subspace __ P!-dance-lie-padded-4x" src="https://github.com/user-attachments/assets/11f7db77-504d-40a6-a52b-a043100cc711" />
+<img width="196" height="244" alt="pony-town--dance-sit-padded-ponyplush-4x" src="https://github.com/user-attachments/assets/54c70c13-6d71-45bf-92a9-f56cee7d0e8e" />
+ONWARD MY $\color{#ff2881}{\text{SUBSPACE}}$-LINGS
+
 <img width="224" height="264" alt="pony-town-icedagger __ P! c+h-fly-blinking-padded-4x" src="https://github.com/user-attachments/assets/1caf8a73-fa06-47a8-8770-cc95d09d16fb" /> 
 <img width="184" height="256" alt="pony-town-displayholic __ c+h-dance move 1-padded-4x (2)" src="https://github.com/user-attachments/assets/348acf06-3c13-4240-b65b-6481c32a3210" /> 
 <img width="216" height="280" alt="pony-town-gammagraft __ s&#39;ata c+h s&#39;oftb-dance-3-padded-ponyplush-4x (1)" src="https://github.com/user-attachments/assets/8b581f2f-6d19-4202-95fd-674e380d1698" />
