@@ -87,7 +87,8 @@ $\color{#3000ff}{\text{te}}$ lings, we say hi</p>
 
 LIMBUS ID : H788167939
 
-<img width="1789" height="899" alt="image" src="https://github.com/user-attachments/assets/400adaf6-e70a-43b0-8ffa-eda9d49d9dd0" />
+<img width="1804" height="878" alt="image" src="https://github.com/user-attachments/assets/dcd58e60-2874-48eb-85b3-4de3efe4db1e" />
+
 
 # $\color{#fc8403}{\text{WIP(S)}}$
 
