@@ -7,6 +7,8 @@
 
 lord I just realized how awkward some pngs look on mobile I'm so sorry
 
+lowk highk taking a mini hiatus bc It's a wonderful Christmas time /lyr mbmb for being supa offlinecore
+
   
 # $\color{#fc8403}{\text{PLSPLS DNI}}$
 * homophobes, transphobes, racists, ableists, sexists
